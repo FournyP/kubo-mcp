@@ -16,11 +16,9 @@ lint:
 fmt:
 	golangci-lint fmt ./...
 
-# Needs deepsearch-mockgen-cli and a TTY. mockgen duplicates the generated client's interfaces; keep one file.
+# Needs mockgen, deepsearch-mockgen-cli v1.0.8 or later and a TTY.
 mocks:
 	deepsearch-mockgen-cli -S ./src -O ./tests -A -P
-	rm -f tests/kubo_mcp_http_kubo_mocks/clients_mocks/client_mock.go \
-		tests/kubo_mcp_http_kubo_mocks/clients_mocks/http_request_doer_mock.go
 
 docker:
 	docker build -f src/kubo_mcp_host/Dockerfile -t kubo-mcp:dev .
