@@ -1,3 +1,9 @@
+## [1.1.4](https://github.com/FournyP/kubo-mcp/compare/v1.1.3...v1.1.4) (2026-12-28)
+
+### :wrench: Miscellaneous Chores
+
+* keep every generated client mock ([#5](https://github.com/FournyP/kubo-mcp/issues/5)) ([3400ee5](https://github.com/FournyP/kubo-mcp/commit/3400ee5834e21c62dafd3c15eee3494a907f2d5b))
+
 ## [1.1.3](https://github.com/FournyP/kubo-mcp/compare/v1.1.2...v1.1.3) (2026-11-21)
 
 ### :wrench: Miscellaneous Chores
